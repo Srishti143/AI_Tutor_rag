@@ -1,0 +1,9 @@
+.venv/
+data/*/
+!data/images.json
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+**/.DS_Store
