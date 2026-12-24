@@ -2,6 +2,8 @@
 
 A local-first AI Tutor chatbot that ingests a chapter PDF, answers student questions using Retrieval-Augmented Generation (RAG) strictly grounded in the chapter, refuses out-of-scope or prompt-injection queries, and automatically displays at most one relevant diagram inline.
 
+**Demo Video:** [Watch the walkthrough](https://drive.google.com/file/d/19_h0gWx8qfoMGMTgkEE-Qpi6126B589Y/view?usp=sharing)
+
 ---
 
 ## 1. Overview and Run Steps
